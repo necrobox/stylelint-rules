@@ -10,9 +10,7 @@ const matchesStringOrRegExp = require('./matchesStringOrRegExp');
  *
  * @returns {boolean}
  */
-module.exports = function optionsMatches(options, propertyName, input) {
-  return Boolean(
-    options && options[propertyName] && typeof input === 'string'
-    && matchesStringOrRegExp(input, options[propertyName]),
-  );
-};
+module.exports = (options, propertyName, input) => Boolean(
+  options && options[propertyName] && typeof input === 'string'
+  && matchesStringOrRegExp(input, options[propertyName]),
+);

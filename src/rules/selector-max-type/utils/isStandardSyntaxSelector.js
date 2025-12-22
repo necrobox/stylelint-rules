@@ -4,8 +4,7 @@
  * @param {string} selector
  * @returns {boolean}
  */
-// eslint-disable-next-line func-names
-module.exports = function (selector) {
+module.exports = (selector) => {
   // SCSS interpolation (compatible with @necrobox/scss-vars-loader)
   if (/#{(?!\$b).+?}/.test(selector)) {
     return false;

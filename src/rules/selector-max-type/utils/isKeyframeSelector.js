@@ -6,8 +6,7 @@ const keywordSets = require('../reference/keywordSets');
  * @param {string} selector
  * @returns {boolean}
  */
-// eslint-disable-next-line func-names
-module.exports = function (selector) {
+module.exports = (selector) => {
   if (keywordSets.keyframeSelectorKeywords.has(selector)) {
     return true;
   }

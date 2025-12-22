@@ -11,7 +11,7 @@
  *
  * @returns {false | {match: string, pattern: (string | RegExp) }}
  */
-module.exports = function matchesStringOrRegExp(input, comparison) {
+module.exports = (input, comparison) => {
   if (!Array.isArray(input)) {
     return testAgainstStringOrRegExpOrArray(input, comparison);
   }

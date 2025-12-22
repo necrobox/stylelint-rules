@@ -24,8 +24,7 @@ const IGNORED_OPTIONS = new Set(['severity', 'message', 'reportDisables']);
  *    - `optional` (optional): If this is `true`, `actual` can be undefined.
  * @return {boolean} Whether or not the options are valid (true = valid)
  */
-// eslint-disable-next-line func-names
-module.exports = function (result, ruleName, ...optionDescriptions) {
+module.exports = (result, ruleName, ...optionDescriptions) => {
   let noErrors = true;
 
   optionDescriptions.forEach((optionDescription) => {

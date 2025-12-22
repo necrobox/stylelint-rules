@@ -8,25 +8,22 @@
  *   and values are either message strings or functions that return message strings
  * @return {{[k: string]: string|Function}} New message object, whose messages will be marked with the rule name
  */
-// eslint-disable-next-line func-names
-module.exports = function (ruleName, messages) {
-  return Object.keys(messages).reduce(
-    /**
-     * @param {{[k: string]: string|Function}} newMessages
-     * @param {string} messageId
-     * @return {{[k: string]: string|Function}}
-     */
-    (newMessages, messageId) => {
-      const messageText = messages[messageId];
+module.exports = (ruleName, messages) => Object.keys(messages).reduce(
+  /**
+   * @param {{[k: string]: string|Function}} newMessages
+   * @param {string} messageId
+   * @return {{[k: string]: string|Function}}
+   */
+  (newMessages, messageId) => {
+    const messageText = messages[messageId];
 
-      if (typeof messageText === 'string') {
-        newMessages[messageId] = `${messageText} (${ruleName})`;
-      } else {
-        newMessages[messageId] = (/** @type {any[]} */ ...args) => `${messageText(...args)} (${ruleName})`;
-      }
+    if (typeof messageText === 'string') {
+      newMessages[messageId] = `${messageText} (${ruleName})`;
+    } else {
+      newMessages[messageId] = (/** @type {any[]} */ ...args) => `${messageText(...args)} (${ruleName})`;
+    }
 
-      return newMessages;
-    },
-    {},
-  );
-};
+    return newMessages;
+  },
+  {},
+);

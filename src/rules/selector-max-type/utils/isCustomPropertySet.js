@@ -7,8 +7,7 @@ const hasBlock = require('./hasBlock');
  * @param {import('postcss').Rule} node
  * @returns {boolean}
  */
-// eslint-disable-next-line func-names
-module.exports = function (node) {
+module.exports = (node) => {
   const selector = _.get(node, 'raws.selector.raw', node.selector);
 
   return (

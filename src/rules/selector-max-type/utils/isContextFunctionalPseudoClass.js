@@ -7,7 +7,7 @@ const keywordSets = require('../reference/keywordSets');
  * @param {import('postcss-selector-parser').Pseudo} node postcss-selector-parser node (of type pseudo)
  * @return {boolean} If `true`, the node is a context-functional pseudo-class
  */
-module.exports = function isContextFunctionalPseudoClass(node) {
+module.exports = (node) => {
   if (node.type === 'pseudo') {
     const normalisedParentName = node.value.toLowerCase().replace(/:+/, '');
 

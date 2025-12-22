@@ -1,4 +1,5 @@
 const _ = require('lodash');
+
 const isCustomPropertySet = require('./isCustomPropertySet');
 const isStandardSyntaxSelector = require('./isStandardSyntaxSelector');
 
@@ -8,8 +9,7 @@ const isStandardSyntaxSelector = require('./isStandardSyntaxSelector');
  * @param {import('postcss').Rule | import('postcss-less').Rule} rule
  * @returns {boolean}
  */
-// eslint-disable-next-line func-names
-module.exports = function (rule) {
+module.exports = (rule) => {
   if (rule.type !== 'rule') {
     return false;
   }
