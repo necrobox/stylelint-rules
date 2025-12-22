@@ -27,5 +27,3 @@ Obviously Stylelint should be installed too.
 
 - [selector-max-type](./docs/rules/selector-max-type.md)  
   Limits the number of type selectors in a selector (compatible with [@necrobox/scss-vars-loader](https://github.com/necrobox/scss-vars-loader)).
-
-[![Sponsored by FunBox](https://funbox.ru/badges/sponsored_by_funbox_centered.svg)](https://funbox.ru)

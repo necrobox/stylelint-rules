@@ -25,5 +25,3 @@ npm install --save-dev @necrobox/stylelint-rules
 
 - [selector-max-type](./docs/rules/selector-max-type.md)  
   Ограничивает кол-во селекторов по типу в одном селекторе (совместимо с [@necrobox/scss-vars-loader](https://github.com/necrobox/scss-vars-loader)).
-
-[![Sponsored by FunBox](https://funbox.ru/badges/sponsored_by_funbox_centered.svg)](https://funbox.ru)
