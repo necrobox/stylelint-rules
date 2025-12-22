@@ -1,4 +1,4 @@
-const prefix = 'funbox-stylelint-rules';
+const prefix = 'necrobox-stylelint-rules';
 
 const namespace = ruleName => `${prefix}/${ruleName}`;
 
