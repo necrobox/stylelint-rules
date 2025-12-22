@@ -6,7 +6,7 @@
  */
 // eslint-disable-next-line func-names
 module.exports = function (selector) {
-  // SCSS interpolation (compatible with @funboxteam/scss-vars-loader)
+  // SCSS interpolation (compatible with @necrobox/scss-vars-loader)
   if (/#{(?!\$b).+?}/.test(selector)) {
     return false;
   }
