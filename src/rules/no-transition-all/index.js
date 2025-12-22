@@ -11,7 +11,7 @@ const isImplicitTransitionAll = (shorthandValue) => {
   const valueParts = parseTransitionValues(shorthandValue).map(value => value.trim().split(' '));
 
   const TIMING_FUNCTION_REGEXP = /^(ease|linear|step|cubic-bezier)/;
-  const PROPERTY_REGEXP = /^[a-z]+(-[a-z]+)?$/;
+  const PROPERTY_REGEXP = /^[a-z]+(-[a-z]+)*$/;
 
   for (let i = 0; i < valueParts.length; i += 1) {
     if (!valueParts[i].some(value => PROPERTY_REGEXP.test(value) && !TIMING_FUNCTION_REGEXP.test(value))) {
