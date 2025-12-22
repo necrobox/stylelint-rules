@@ -1,6 +1,6 @@
 {
   "name": "@necrobox/stylelint-rules",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "description": "A collection of SCSS rules missing in stylelint-scss",
   "author": "Natalia Andreychenko <natandreychenko@gmail.com> (https://github.com/natrey)",
   "license": "MIT",
