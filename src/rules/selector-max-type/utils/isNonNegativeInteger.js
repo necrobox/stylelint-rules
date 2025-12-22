@@ -1,6 +1,4 @@
 /**
  * @param {unknown} value
  */
-module.exports = function isNonNegativeInteger(value) {
-  return Number.isInteger(value) && typeof value === 'number' && value >= 0;
-};
+module.exports = (value) => Number.isInteger(value) && typeof value === 'number' && value >= 0;

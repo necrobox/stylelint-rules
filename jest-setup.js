@@ -1,4 +1,5 @@
-const { getObjectPath } = require('@funboxteam/diamonds');
+const { getObjectPath } = require('@necrobox/diamonds');
+
 const stylelint = require('stylelint');
 
 global.testRule = (rule, schema) => {

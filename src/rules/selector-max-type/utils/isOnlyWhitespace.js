@@ -6,8 +6,7 @@ const isWhitespace = require('./isWhitespace');
  * @param {string} input
  * @returns {boolean}
  */
-// eslint-disable-next-line func-names
-module.exports = function (input) {
+module.exports = (input) => {
   let isOnlyWhitespace = true;
 
   for (let i = 0, l = input.length; i < l; i++) {

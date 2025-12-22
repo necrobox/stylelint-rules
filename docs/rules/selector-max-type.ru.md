@@ -2,7 +2,6 @@
 
 Ограничивает кол-во селекторов по типу в одном селекторе.
 
-<!-- prettier-ignore -->
 ```css
     a {}
 /** ↑
@@ -21,19 +20,16 @@
 
 Следующие паттерны будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div a span {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div a {
   & span {}
 }
 ```
 
-<!-- prettier-ignore -->
 ```css
 div a {
   & > a {}
@@ -42,34 +38,28 @@ div a {
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div a {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 .foo div a {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div.foo a {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 /* каждый селектор в списке селекторов обрабатывается отдельно */
 div,
 a span {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 /* `span` расположен внутри `:not()`, поэтому будет обработан отдельно */
 div a .foo:not(span) {}
@@ -87,12 +77,10 @@ div a .foo:not(span) {}
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div span > a {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 #bar div span > a {}
 ```
@@ -105,12 +93,10 @@ div span > a {}
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div span a.foo {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div span a#bar {}
 ```
@@ -123,12 +109,10 @@ div span a#bar {}
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 .foo div span a {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 #bar div span a {}
 ```
@@ -141,12 +125,10 @@ div span a#bar {}
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div a + span {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 #bar + div + span + a + span {}
 ```
@@ -163,17 +145,14 @@ div a + span {}
 
 Следующие паттерны _не_ будут вызывать ошибку:
 
-<!-- prettier-ignore -->
 ```css
 div a custom {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div a my-type {}
 ```
 
-<!-- prettier-ignore -->
 ```css
 div a my-other-type {}
 ```

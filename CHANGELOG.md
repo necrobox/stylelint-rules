@@ -1,5 +1,14 @@
 # Changelog
 
+## 4.0.0 (22.12.2025)
+
+Ensured Node.js 20, 22 & 24 support.
+
+Fixed `no-transition-all` false positive case for properties with 2+ dashes in the name (e.g. `text-underline-color`).
+
+Moved package from @funboxteam to @necrobox scope.
+
+
 ## 3.0.0 (08.06.2023)
 
 Dropped Node.js 12 support.

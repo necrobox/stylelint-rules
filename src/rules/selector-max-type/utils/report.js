@@ -25,8 +25,7 @@ const _ = require('lodash');
  * You *must* pass *either* a node or a line number.
  * @param {Violation} violation
  */
-// eslint-disable-next-line func-names
-module.exports = function (violation) {
+module.exports = (violation) => {
   const ruleName = violation.ruleName;
   const result = violation.result;
   const message = violation.message;

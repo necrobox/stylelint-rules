@@ -18,8 +18,8 @@ testRule(rule, {
     {
       code: `
       .test-multiple-pass {
-        -webkit-transition: width 2s, height 2s, background-color 2s, -webkit-transform 2s;
-        transition: width 2s, height 2s, background-color 2s, transform 2s;
+        -webkit-transition: width 2s, height 2s, background-color 2s, -webkit-transform 2s, text-underline-color 2s;
+        transition: width 2s, height 2s, background-color 2s, transform 2s, text-underline-color 2s;
       }
      `,
       description: 'Multiple properties.',

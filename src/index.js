@@ -1,4 +1,5 @@
 const createPlugin = require('stylelint').createPlugin;
+
 const namespace = require('./utils/namespace');
 const rules = require('./rules');
 
