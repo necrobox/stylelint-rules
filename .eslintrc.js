@@ -1,5 +1,5 @@
 module.exports = {
-  extends: '@funboxteam',
+  extends: '@necrobox',
   globals: {
     testRule: true,
     expect: true,
